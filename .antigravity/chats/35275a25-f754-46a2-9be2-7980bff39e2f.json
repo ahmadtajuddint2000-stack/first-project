@@ -3,6 +3,31 @@
   "name": "please go into my gamehub and",
   "createdAt": "2026-12-21T06:45:54.791Z",
   "filename": "35275a25-f754-46a2-9be2-7980bff39e2f.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "8fc7ea9e-038f-4c5d-9426-0e2e5df33e9f",
+      "role": "user",
+      "content": "please go into my gamehub and please fix fifa 19 stuck in training drill can't start a match",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-21T06:46:28.610Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "2c074db6-d615-475e-9c49-2bc3233fa242",
+      "role": "agent",
+      "content": "Your weekly Google allowance for this model is used up.\nIt comes back in about 5 days.\nTwo ways to keep going now:\n- Pick another model in the app — each family has its own allowance, and the picker shows what's left.\n- Get more from Google: https://antigravity.google/g1-upgrade",
+      "status": "error",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "8fc7ea9e-038f-4c5d-9426-0e2e5df33e9f",
+      "created_at": "2026-12-21T06:46:31.335Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
