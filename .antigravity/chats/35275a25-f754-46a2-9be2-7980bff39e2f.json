@@ -52,6 +52,18 @@
       "created_at": "2026-12-22T03:01:23.296Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "eb4ec20a-8a58-4c76-bd4d-7ad4ae47afa5",
+      "role": "user",
+      "content": "gamehub on my phone. can you fix it for me",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T03:02:18.704Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
