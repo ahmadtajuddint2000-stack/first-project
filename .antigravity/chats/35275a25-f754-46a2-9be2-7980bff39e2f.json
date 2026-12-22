@@ -28,6 +28,18 @@
       "created_at": "2026-12-21T06:46:31.335Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "1c4ec812-d01b-48da-8172-d775dbc110a9",
+      "role": "user",
+      "content": "fifa 19 stuck on training drill can't start a match",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T03:00:24.711Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
